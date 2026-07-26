@@ -1,0 +1,54 @@
+{
+  "service_no": "OILPM260718055",
+  "site_id": "OILPM30051853",
+  "functional_location": "O-SS-GOV-30051853",
+  "equipment": [],
+  "object_part_types": [
+    "SSINFSTD - ที่เติมลมดิจิตอล",
+    "SSTKUG - ถังน้ำมันใต้ดิน",
+    "SSPIPE - ระบบท่อน้ำมัน",
+    "SSATG - ระบบ ATG",
+    "SSBUILD - ระบบสถานีบริการ",
+    "SSSIGN - ป้ายสถานีบริการ",
+    "SSAIRCOM - เครื่องทำลม",
+    "SSTYPINF - ที่เติมลม(เคลื่อนที่)",
+    "SSINFSTN - ที่เติมลม(อยู่กับที่)",
+    "SSDISP - ตู้จ่ายน้ำมัน",
+    "SSOGEARP - เครื่องอัดน้ำมันเกียร์",
+    "SSGREASP - เครื่องอัดจารบี",
+    "SSHOIST - เครื่องยกรถ",
+    "SSHPWACP - เครื่องฉีดน้ำแรง",
+    "SSSTP - STP"
+  ],
+  "verified_dependency_example": {
+    "object_part_type": {
+      "id": "1157",
+      "label": "SSINFSTD - ที่เติมลมดิจิตอล"
+    },
+    "object_part": {
+      "key": "T301",
+      "label": "T301-ที่เติมลมดิจิตอล-หน้าจอ"
+    },
+    "damage_category": {
+      "id": "5103",
+      "key": "T301",
+      "label": "T301-ที่เติมลมดิจิตอล-หน้าจอ"
+    },
+    "damage_details": [
+      "001-ขึ้น Error Code",
+      "002-หน้าจอดับ",
+      "003-หน้าจอชำรุด",
+      "004-อื่น ๆ"
+    ],
+    "cause_details": [
+      "001-ขึ้น Error Code",
+      "002-หน้าจอดับ",
+      "003-หน้าจอชำรุด",
+      "004-อื่น ๆ"
+    ],
+    "activity_details": [
+      "001-แก้ไขระบบไฟฟ้า",
+      "002-อื่น ๆ"
+    ]
+  }
+}
